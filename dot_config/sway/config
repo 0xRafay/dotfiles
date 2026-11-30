@@ -8,12 +8,12 @@
 #
 
 # Cursor Themes
-#seat seat0 xcursor_theme Bibata-Modern-Ice 28
+seat * xcursor_theme Bibata-Modern-Ice 24
 
-#exec_always {
-#    export XCURSOR_THEME=Bibata-Modern-Ice
-#    export XCURSOR_SIZE=28
-#}
+exec_always {
+    export XCURSOR_THEME=Bibata-Modern-Ice
+    export XCURSOR_SIZE=24
+}
 
 # https://github.com/swaywm/sway/wiki/GTK-3-settings-on-Wayland
 
@@ -23,6 +23,7 @@ exec_always {
     #gsettings set $gnome-schema gtk-theme 'Your theme'
     #gsettings set $gnome-schema icon-theme 'Your icon theme'
     gsettings set $gnome-schema cursor-theme 'Bibata-Modern-Ice'
+    gsettings set $gnome-schema cursor-size 24
     #gsettings set $gnome-schema font-name 'Your font name'
     gsettings set org.gnome.desktop.interface text-scaling-factor 1.1
 }

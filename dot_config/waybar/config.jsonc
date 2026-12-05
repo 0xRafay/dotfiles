@@ -6,7 +6,7 @@
     "margin": "3, 0, 2, 0",
     "modules-left": ["custom/launcher", "custom/sep", "sway/workspaces", "cpu", "memory", "disk", "custom/recorder", "custom/audiorec"],
     "modules-center": ["clock"],
-    "modules-right": ["tray", "backlight", "idle_inhibitor", "pulseaudio", "network", "battery", "custom/power"],
+    "modules-right": ["tray", "idle_inhibitor", "pulseaudio", "network", "battery", "custom/power"],
 
     "sway/workspaces": {
         "format": "{icon}",

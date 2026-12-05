@@ -2,7 +2,7 @@
   transition: none;
   box-shadow: none;
   font-family: JetBrainsMono;
-  font-size: 12.5px;
+  font-size: 14px;
 }
 
 #waybar {
@@ -71,6 +71,7 @@
 #clock {
   color: #89CFF0;
   margin: 4px 2px;
+  font-size: 16;
 }
 
 #custom-sep {

@@ -56,6 +56,9 @@ set $rofi_cmd rofi \
 # TODO: add window with the next release of rofi-wayland
 set $menu $rofi_cmd -show combi -combi-modes drun#run -modes combi
 
+exec swaymsg "workspace 1, exec $term"
+exec swaymsg "workspace 10, exec librewolf"
+
 ### Output configuration
 #
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)

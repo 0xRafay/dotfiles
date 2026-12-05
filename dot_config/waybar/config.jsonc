@@ -47,7 +47,13 @@
         "interval": 1,
         "locale": "C", 
         "format": "{:%e/%m/%y}",
-        "format-alt": "{:%-H:%M}"
+        "format-alt": "{:%I:%M}",
+        "tooltip-format": "<tt>{calendar}</tt>",
+        "calendar": {
+        "format": {
+            "today": "<span color='#ffcc66'><b>{}</b></span>"
+         }
+        }
     },
 
     "cpu": {

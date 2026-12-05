@@ -11,15 +11,17 @@
     "sway/workspaces": {
         "format": "{icon}",
         "format-icons": {
-            "1": "1",
-            "2": "2",
-            "3": "3",
-            "4": "4",
-            "5": "5",
-            "6": "6",
-            "7": "7",
-            "8": "8",
-            "urgent": ""
+            "1": "<span font='10'>1</span>",
+            "2": "<span font='10'>2</span>",
+            "3": "<span font='10'>3</span>",
+            "4": "<span font='10'>4</span>",
+            "5": "<span font='10'>5</span>",
+            "6": "<span font='10'>6</span>",
+            "7": "<span font='10'>7</span>",
+            "8": "<span font='10'>8</span>",
+            "9": "<span font='10'>9</span>",
+            "10": "<span font='10'>10</span>",
+            "urgent": "<span font='10'></span>"
             // "focused": "",
             // "default": ""
         }

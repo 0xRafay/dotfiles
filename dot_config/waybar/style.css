@@ -59,7 +59,7 @@
   border-left: none;
 }
 
-#mode, #battery, #cpu, #disk, #memory, #network, #pulseaudio, #idle_inhibitor, #backlight, #mpd, #clock, #temperature {
+#mode, #battery, #cpu, #disk, #memory, #network, #pulseaudio, #idle_inhibitor, #backlight, #clock, #temperature {
   color: #89CFF0;
   margin: 4px 2px;
   padding: 0 6px;
@@ -71,13 +71,6 @@
 #clock {
   color: #89CFF0;
   margin: 4px 2px;
-}
-
-#mpd *{
-  color: #89CFF0;
-  min-width: 10px;
-  font-size: 11px;
-  font-family: JetBrainsMono;
 }
 
 #custom-sep {

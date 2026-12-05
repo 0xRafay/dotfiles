@@ -47,7 +47,7 @@
         "interval": 1,
         "locale": "C", 
         "format": "{:%I:%M %p}",
-        "format-alt": " {:%a,%b %d}" // Icon: calendar-alt
+        "format-alt": "{:%a,%b %d}" // Icon: calendar-alt
     },
 
     "cpu": {
@@ -92,7 +92,7 @@
         "format": "{icon}",
         "format-alt": "{ipaddr}/{cidr} {icon}",
         "format-alt-click": "click-right",
-        "format-wifi": "{icon} ({signalStrength}%)",
+        "format-wifi": "{icon}\u2009\u2009", /*({signalStrength}%) */
         "format-icons": {
             "wifi": ["睊", "直" ,""],
             "ethernet": [""],

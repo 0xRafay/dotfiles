@@ -105,10 +105,10 @@
     "pulseaudio": {
       // "scroll-step": 1, // %, can be a float
       "format": " (V){volume}% {format_source}",
-      "format-bluetooth": "B{volume}% {format_source}",
+      "format-bluetooth": "(B){volume}% {format_source}",
       "format-bluetooth-muted": " {format_source}",
       "format-muted": "  {format_source}",
-      "format-source": " {volume}%",
+      "format-source": "(M){volume}%",
       "format-source-muted": "",
       "format-icons": {
         "headphone": "",

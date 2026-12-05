@@ -4,7 +4,7 @@
     "height": 10,
     "width": 1350,
     "margin": "3, 0, 2, 0",
-    "modules-left": ["custom/launcher", "sway/workspaces", "cpu", "memory", "disk", "custom/recorder", "custom/audiorec"],
+    "modules-left": ["custom/launcher", "custom/sep", "sway/workspaces", "cpu", "memory", "disk", "custom/recorder", "custom/audiorec"],
     "modules-center": ["mpd"],
     "modules-right": ["tray", "backlight", "idle_inhibitor", "pulseaudio", "network", "battery", "clock", "custom/power"],
 
@@ -30,6 +30,11 @@
     "custom/launcher": {
         "format":"<span font='16' rise='-1000'>󰣛</span>\u2009",
         "on-click": "exec rofi",
+        "tooltip": false,
+    },
+
+    "custom/sep": {
+        "format": "<span font='12'>|</span>",
         "tooltip": false,
     },
 

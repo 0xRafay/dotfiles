@@ -3,14 +3,14 @@
   box-shadow: none;
   font-family: JetBrainsMono;
   font-size: 14px;
+  color: #FFFFFF;
 }
 
 #waybar {
   margin-top: 14px;
   background: rgba(52,45,113,0.3);
   border-radius: 12px;
-  border: 2px solid #FFFFFF;
-  color: #89CFF0;
+  border: 2px solid #B8BDBB;
 }
 
 #workspaces {
@@ -21,17 +21,20 @@
 #workspaces button {
   margin: 3px 0;
   padding: 0 4px;
-  color: #89CFF0;
+  color: orange;
 }
 
 #workspaces button.visible {
-    color: #FFFFFF;
 }
 
-#workspaces button.focused {
-  border-radius: 40px;
-  color: #000000;
-  background-color: #ACEEFB;
+#workspaces button.focused label {
+  border-radius: 50%;
+  min-width: 14px; /* w & h both need to be same */
+  min-height: 14px;
+  padding: 0px 4px 0px 5px;
+  margin: 4px 0px 4px 0px;
+  color: black;
+  background-color: #FFFFFF;
 }
 
 #workspaces button.urgent {
@@ -50,9 +53,9 @@
 }
 
 #tray * {
-  color: #89CFF0;
-  padding: 0 6px;
-  border-left: 1px solid black;
+  color: black;
+  padding: 0 2px;
+  /* border-left: 1px solid black; */ /* i have no idea why this would be useful*/
 }
 
 #tray *:first-child {
@@ -60,7 +63,6 @@
 }
 
 #mode, #battery, #cpu, #disk, #memory, #network, #pulseaudio, #idle_inhibitor, #backlight, #clock, #temperature {
-  color: #89CFF0;
   margin: 4px 2px;
   padding: 0 6px;
   border-radius: 20px;
@@ -68,10 +70,26 @@
   background-color: transparent;
 }
 
+#idle_inhibitor {
+    margin: 0px 14px 0px -5px;
+}
+
+#memory, #cpu {
+    margin: 0px 0px 0px 0px;
+}
+
+#network {
+    color: orange;
+    margin: 0 12px 0 0;
+}
+
 #clock {
-  color: #89CFF0;
   margin: 4px 2px;
   font-size: 16;
+}
+
+#pulseaudio {
+    margin: 0px 10px 0px 0px;
 }
 
 #custom-sep {
@@ -80,7 +98,6 @@
 }
 
 #custom-power{
-  color: #89CFF0;
   margin: 4px 5px 4px 1px;
   padding: 0 6px;
   background-color: #722F37;
@@ -89,7 +106,6 @@
 }
 
 #custom-recorder, #custom-audiorec {
-  color: #89CFF0;
   margin: 4px 2px;
   padding: 0 6px;
   background-color: rgba(175,65,84,0.8);
@@ -98,7 +114,6 @@
 #custom-launcher{
   margin: 4px 1px 4px 5px;
   padding: 0px 9px 0px 6px;
-  background-color: #722F37;
   border-radius: 10px;
   min-width: 15px;
 }

@@ -4,9 +4,9 @@
     "height": 10,
     "width": 1350,
     "margin": "3, 0, 2, 0",
-    "modules-left": ["custom/launcher", "custom/sep", "sway/workspaces", "cpu", "memory", "disk", "custom/recorder", "custom/audiorec"],
+    "modules-left": ["custom/launcher", "custom/sep", "sway/workspaces"],
     "modules-center": ["clock"],
-    "modules-right": ["tray", "idle_inhibitor", "pulseaudio", "network", "battery", "custom/power"],
+    "modules-right": ["tray", "custom/sep", "cpu", "memory", "custom/sep", "pulseaudio", "custom/sep", "network", "idle_inhibitor", "battery"],
 
     "sway/workspaces": {
         "format": "{icon}",
@@ -46,20 +46,20 @@
     "clock": {
         "interval": 1,
         "locale": "C", 
-        "format": "{:%I:%M %p}",
-        "format-alt": "{:%a,%b %d}" // Icon: calendar-alt
+        "format": "{:%e/%m/%y}",
+        "format-alt": "{:%-H:%M}"
     },
 
     "cpu": {
         "interval": 10,
-        "format": " {usage}%",
+        "format": "{usage}%",
         "max-length": 10,
         "on-click": "kitty -e 'htop'"
     },
 
     "memory": {
         "interval": 30,
-        "format": " {used:0.2f}GB",
+        "format": "{used:0.2f}GB",
 
         "max-length": 10,
         "tooltip": false,
@@ -92,7 +92,7 @@
         "format": "{icon}",
         "format-alt": "{ipaddr}/{cidr} {icon}",
         "format-alt-click": "click-right",
-        "format-wifi": "{icon}\u2009\u2009", /*({signalStrength}%) */
+        "format-wifi": "{icon}", /*({signalStrength}%) */
         "format-icons": {
             "wifi": ["睊", "直" ,""],
             "ethernet": [""],
@@ -104,8 +104,8 @@
 
     "pulseaudio": {
       // "scroll-step": 1, // %, can be a float
-      "format": "{icon} {volume}% {format_source}",
-      "format-bluetooth": "{icon} {volume}% {format_source}",
+      "format": " (V){volume}% {format_source}",
+      "format-bluetooth": "B{volume}% {format_source}",
       "format-bluetooth-muted": " {format_source}",
       "format-muted": "  {format_source}",
       "format-source": " {volume}%",

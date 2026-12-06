@@ -1,5 +1,4 @@
 return {
-    'NMAC427/guess-indent.nvim',
-    event = 'InsertEnter',
-    opts = {},
+  'NMAC427/guess-indent.nvim',
+  opts = {},
 }

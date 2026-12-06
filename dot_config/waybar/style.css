@@ -14,17 +14,19 @@
 }
 
 #workspaces {
-  margin: 0 3px;
   color: transparent;
 }
 
 #workspaces button {
-  margin: 3px 0;
-  padding: 0 4px;
-  color: orange;
+  margin: 0px;
+  padding: 4px 4px 4px 4px;
 }
 
 #workspaces button.visible {
+}
+
+#workspaces button:hover label {
+    color: black;
 }
 
 #workspaces button.focused label {

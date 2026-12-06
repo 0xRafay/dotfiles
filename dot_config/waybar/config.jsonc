@@ -21,7 +21,7 @@
             "8": "<span font='10'>8</span>",
             "9": "<span font='10'>9</span>",
             "10": "<span font='10'>10</span>",
-            "urgent": "<span font='10'></span>"
+            // "urgent": "<span font='10'></span>"
             // "focused": "",
             // "default": ""
         }

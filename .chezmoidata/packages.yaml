@@ -37,6 +37,9 @@ packages:
       - 'librewolf'
       - 'bibata-cursor-themes'
 
+      # Linters
+      - 'shellcheck'
+
       # WayScriber
       - 'wayscriber'
       - 'wayscriber-configurator'

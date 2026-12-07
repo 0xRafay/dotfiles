@@ -1,50 +1,52 @@
 * {
   transition: none;
   box-shadow: none;
-  font-family: JetBrainsMono;
-  font-size: 14px;
+  font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", monospace;
+  font-size: 13px;
+  font-weight: 600;
   color: #FFFFFF;
 }
 
 #waybar {
-  margin-top: 14px;
   background: rgba(52,45,113,0.3);
-  border-radius: 12px;
+  border-radius: 10px;
   border: 2px solid #B8BDBB;
 }
 
 #workspaces {
-  color: transparent;
+  margin: 0px 4px 0px 4px;
 }
 
 #workspaces button {
-  margin: 0px;
-  padding: 4px 4px 4px 4px;
+  min-height: 0;
+  min-width: 0;
+  margin: 2px 2px;
+  padding: 1px 7px;
+  border-radius: 7px;
+  background: transparent;
+}
+
+#workspaces button label {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.65);
 }
 
 #workspaces button.visible {
+}
+
+#workspaces button.focused label {
+  color: #FFFFFF;
+  font-weight: 900;
 }
 
 #workspaces button:hover label {
     color: black;
 }
 
-#workspaces button.focused label {
-  border-radius: 50%;
-  min-width: 14px; /* w & h both need to be same */
-  min-height: 14px;
-  padding: 0px 4px 0px 5px;
-  margin: 4px 0px 4px 0px;
-  color: black;
-  background-color: #FFFFFF;
-}
-
-#workspaces button.urgent {
-  border-radius: 10px;
-}
-
 #workspaces button.urgent * {
   color: rgba(246,71,71,0.8);
+  font-weight: 900;
 }
 
 #tray {

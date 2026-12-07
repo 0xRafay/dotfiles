@@ -2,15 +2,15 @@
   transition: none;
   box-shadow: none;
   font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", monospace;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
   color: #FFFFFF;
 }
 
 #waybar {
-  background: rgba(52,45,113,0.3);
-  border-radius: 10px;
   border: 2px solid #B8BDBB;
+  border-radius: 10px;
+  background: rgba(52,45,113,0.3);
 }
 
 #workspaces {
@@ -67,7 +67,7 @@
 }
 
 #mode, #battery, #cpu, #disk, #memory, #network, #pulseaudio, #idle_inhibitor, #backlight, #clock, #temperature {
-  margin: 4px 2px;
+  margin: 2px 0px;
   padding: 0 6px;
   border-radius: 20px;
   min-width: 10px;
@@ -89,7 +89,8 @@
 
 #clock {
   margin: 4px 2px;
-  font-size: 16;
+  font-size: 14;
+  font-weight: 600;
 }
 
 #pulseaudio {
@@ -102,7 +103,7 @@
 }
 
 #custom-power{
-  margin: 4px 5px 4px 1px;
+  margin: 1px 5px 1px 1px;
   padding: 0 6px;
   background-color: #722F37;
   border-radius: 10px;
@@ -110,13 +111,13 @@
 }
 
 #custom-recorder, #custom-audiorec {
-  margin: 4px 2px;
+  margin: 1px 2px;
   padding: 0 6px;
   background-color: rgba(175,65,84,0.8);
 }
 
 #custom-launcher{
-  margin: 4px 1px 4px 5px;
+  margin: 1px 1px 1px 5px;
   padding: 0px 9px 0px 6px;
   border-radius: 10px;
   min-width: 15px;

@@ -1,9 +1,8 @@
 {
-    "layer": "bottom",
+    "layer": "top",
     "position": "top",
-    "height": 10,
-    "width": 1350,
-    "margin": "3, 0, 2, 0",
+    "height": 24,
+    "margin": "0, 200, 2, 200",
     "modules-left": ["custom/launcher", "custom/sep", "sway/workspaces"],
     "modules-center": ["clock"],
     "modules-right": ["tray", "custom/sep", "cpu", "memory", "custom/sep", "pulseaudio", "custom/sep", "network", "idle_inhibitor", "battery"],

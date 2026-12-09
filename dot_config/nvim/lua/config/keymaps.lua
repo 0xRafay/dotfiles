@@ -11,6 +11,11 @@ keymap('n', '<leader>l', function()
   pcall(lint.try_lint)
 end, { desc = 'Lint file' })
 
+-- LSP Hover
+vim.keymap.set('n', 'K', function()
+  vim.lsp.buf.hover { border = "double", max_height = 25, max_width = 120 }
+end, { desc = "Hover documentation" })
+
 keymap('n', 'gs', function()
   vim.lsp.buf.signature_help()
 end, opts)

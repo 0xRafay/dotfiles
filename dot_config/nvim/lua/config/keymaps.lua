@@ -12,13 +12,21 @@ keymap('n', '<leader>l', function()
 end, { desc = 'Lint file' })
 
 -- LSP Hover
-vim.keymap.set('n', 'K', function()
-  vim.lsp.buf.hover { border = "double", max_height = 25, max_width = 120 }
+keymap('n', 'K', function()
+  vim.lsp.buf.hover {
+    border = "double",
+    max_height = 25,
+    max_width = 120
+  }
 end, { desc = "Hover documentation" })
 
 keymap('n', 'gs', function()
-  vim.lsp.buf.signature_help()
-end, opts)
+  vim.lsp.buf.signature_help({
+    border = "single",
+    max_height = 25,
+    max_width = 120
+  })
+end, { desc = "Signature Info" }, opts)
 
 -- Diagnostic
 keymap('n', '<leader>ld', function()
@@ -26,7 +34,9 @@ keymap('n', '<leader>ld', function()
 end, { desc = 'Show diagnostics' })
 
 keymap('n', ']d', function()
-  vim.diagnostic.jump({ count = 1 })
+  vim.diagnostic.jump({
+    count = 1
+  })
 end, { desc = 'Next diagnostic' })
 
 keymap('n', '[d', function()

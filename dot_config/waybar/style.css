@@ -41,7 +41,8 @@
 }
 
 #workspaces button:hover label {
-    color: black;
+  color: white;
+  background-color: black;
 }
 
 #workspaces button.urgent * {

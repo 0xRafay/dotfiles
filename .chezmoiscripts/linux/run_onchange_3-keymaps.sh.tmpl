@@ -4,7 +4,9 @@
 
 set -e
 
-cat > /tmp/keyd-default.conf <<'EOF'
+tmp=$(mktemp)
+
+cat > "$tmp" <<'EOF'
 [ids]
 *
 
@@ -14,7 +16,7 @@ esc = capslock
 EOF
 
 sudo mkdir -p /etc/keyd
-sudo mv /tmp/keyd-default.conf /etc/keyd/default.conf
+sudo mv "$tmp" /etc/keyd/default.conf
 sudo systemctl enable --now keyd
 sudo keyd reload
 {{ end -}}

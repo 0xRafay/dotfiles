@@ -146,16 +146,15 @@ unsetopt HIST_IGNORE_ALL_DUPS
 unsetopt HIST_SAVE_NO_DUPS
 
 # emacs
-# bindkey -e
-set -o vi
+bindkey -e
 
 # function does nothing
-
 noop() { : }
 
 zle -N noop
 
-bindkey -M vicmd ':' noop
+#bindkey -M vicmd ':' noop
+#bindkey -r -M vimcmd '-'
 
 # ===== KEYBINDINGS =====
 
@@ -164,11 +163,6 @@ WORDCHARS=''
 # Navigation
 bindkey "^[[1;5C" forward-word      # Ctrl+Right
 bindkey "^[[1;5D" backward-word     # Ctrl+Left
-
-#bindkey "^[[H" beginning-of-line    # Home
-#bindkey "^[[F" end-of-line          # End
-
-# Editing
 
 # opening in editor
 autoload -z edit-command-line

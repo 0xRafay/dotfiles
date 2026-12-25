@@ -47,7 +47,7 @@ return {
     dependencies = { 'nvim-treesitter/nvim-treesitter' },
     opts = {
       enable = true,
-      max_lines = 3,
+      max_lines = 2,
       multiline_threshold = 1,
       trim_scope = 'outer',
       mode = 'cursor',

@@ -3,7 +3,9 @@ return {
   priority = 1000,
   lazy = false,
   opts = {
-    highlights = {},
+    highlights = {
+      TreesitterContext = { bg = "#1a1a1a" },
+    },
     colors = {
       onedark_dark = { bg = '#050505' },
     },

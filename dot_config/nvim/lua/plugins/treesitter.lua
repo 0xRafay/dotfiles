@@ -37,6 +37,10 @@ return {
         pattern = parsers,
         callback = function()
           vim.treesitter.start()
+          vim.wo.foldexpr = 'v:lua.vim.treesitter.foldexpr()'
+          vim.wo.foldmethod = 'expr'
+          vim.wo.foldlevel = 99
+          vim.o.foldlevelstart = 99
         end,
       })
     end,

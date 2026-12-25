@@ -108,12 +108,6 @@ export PATH="$HOME/go/bin:$PATH"
 
 # Dotnet
 export PATH="$PATH:$HOME/.dotnet/tools"
-# Mise
-if command -v mise &> /dev/null; then
-  eval "$(mise activate zsh)"
-  elif [[ -x "$HOME/.local/bin/mise" ]]; then
-    eval "$($HOME/.local/bin/mise activate zsh)"
-fi
 
 # XDG setup
 export XDG_CONFIG_HOME="$HOME/.config"

@@ -146,7 +146,7 @@ unsetopt HIST_IGNORE_ALL_DUPS
 unsetopt HIST_SAVE_NO_DUPS
 
 # emacs
-bindkey -e
+bindkey -v
 
 # function does nothing
 noop() { : }
@@ -155,6 +155,7 @@ zle -N noop
 
 #bindkey -M vicmd ':' noop
 #bindkey -r -M vimcmd '-'
+bindkey -M vicmd -r ':'
 
 # ===== KEYBINDINGS =====
 

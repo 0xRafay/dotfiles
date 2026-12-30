@@ -11,6 +11,7 @@ return {
       html = { 'prettierd', 'prettier' },
       css = { 'prettierd', 'prettier' },
       java = { 'google-java-format' },
+      nix = { 'nixfmt' },
     },
     formatters = {
       stylua = {
